@@ -18,7 +18,7 @@ export function Navbar() {
   }, [])
 
   return (
-    <header className={`fixed w-full top-0 z-50 transition-all duration-300 ${
+    <header className={`fixed w-full top-0 z-50 invert transition-all duration-300 ${
       isScrolled 
         ? 'bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60' 
         : 'bg-transparent'
