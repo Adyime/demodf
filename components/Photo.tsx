@@ -7,15 +7,15 @@ const Photo = () => {
       <div className="relative">
         <Image src="/images/p5.jpeg" alt="Photo" width={1000} height={1000} />
         <div className="absolute top-4 left-4 flex flex-col justify-center items-start text-white">
-          <h2 className="text-4xl text-black font-regular">NEW SETS</h2>
-          <p className="text-lg text-black">SHOP NOW</p>
+          <h2 className="text-sm md:text-4xl text-black font-regular">NEW SETS</h2>
+          <p className="text-sm md:text-lg text-black">SHOP NOW</p>
         </div>
       </div>
       <div className="relative">
         <Image src="/images/p6.jpeg" alt="Photo" width={1000} height={1000} />
         <div className="absolute top-4 left-4 flex flex-col justify-center items-start text-black">
-          <h2 className="text-4xl text-black font-regular">NEW CLOTHING</h2>
-          <p className="text-lg text-black">SHOP NOW</p>
+          <h2 className="text-sm md:text-4xl text-black font-regular">NEW CLOTHING</h2>
+          <p className="text-sm md:text-lg text-black">SHOP NOW</p>
         </div>
       </div>
     </div>
