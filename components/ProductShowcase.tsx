@@ -5,14 +5,10 @@ import { AnimatedSection } from "./AnimatedSection"
 
 export function ProductShowcase() {
   const products = [
-    { id: 1, alt: "Look 1", src: "/images/1.jpg" , price: "$100" , name: "Black dress" },
-    { id: 2, alt: "Look 2", src: "/images/2.jpg" , price: "$130" , name: "Red dress" },
-    { id: 3, alt: "Look 3", src: "/images/3.jpg" , price: "$140" , name: "Black dress" },
-    { id: 4, alt: "Look 4", src: "/images/4.jpg" , price: "$150" , name: "Red dress" },
-    { id: 5, alt: "Look 5", src: "/images/5.jpg" , price: "$160" , name: "Red dress" },
-    { id: 6, alt: "Look 6", src: "/images/6.jpg" , price: "$120" , name: "Red dress" },
-    { id: 7, alt: "Look 7", src: "/images/1.jpg" , price: "$90" , name: "Black dress" },
-    { id: 8, alt: "Look 8", src: "/images/2.jpg" , price: "$110" , name: "Red dress" },
+    { id: 1, alt: "Look 1", src: "/images/p3.jpeg" , price: "$100" , name: "Black dress" },
+    { id: 2, alt: "Look 2", src: "/images/p8.jpeg" , price: "$130" , name: "Red dress" },
+    { id: 3, alt: "Look 3", src: "/images/p4.jpeg" , price: "$140" , name: "Black dress" },
+ 
   ]
 
   return (
@@ -28,7 +24,7 @@ export function ProductShowcase() {
             </p>
           </header>
 
-          <div className="grid grid-cols-2  md:grid-cols-4 md:gap-4">
+          <div className="grid grid-cols-2  md:grid-cols-3 cursor-pointer md:gap-4">
             {products.map((p) => (
               <figure key={p.id} className="w-full py-2">
                 <div className=" w-full overflow-hidden">

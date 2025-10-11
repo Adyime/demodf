@@ -4,6 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { ProductShowcase } from "@/components/ProductShowcase";
 import { SectionProduct } from "@/components/SectionProduct";
 import { AnimatedSection } from "@/components/AnimatedSection";
+import Photo from "@/components/Photo";
 
 export default function Page() {
   return (
@@ -11,9 +12,10 @@ export default function Page() {
       <Navbar />
       <main>
         <Hero />
+        <Photo />
         <ProductShowcase />
         <BannerSection />
-        <SectionProduct />
+        {/* <SectionProduct /> */}
         <AnimatedSection delay={0.3}>
           <section className="mx-auto w-full px-4 py-10 md:px-6 md:py-16">
             <div className="grid grid-cols-1 gap-10 md:grid-cols-2">

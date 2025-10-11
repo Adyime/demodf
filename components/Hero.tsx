@@ -7,11 +7,23 @@ export function Hero() {
      <AnimatedSection>
        <div className="mx-auto w-full">
          <figure className="relative">
-           <Image src="/images/homebanner.svg" alt="Editorial campaign banner" 
+       
+           <Image src="/images/p3.jpeg" alt="Editorial campaign banner" 
            className="w-full h-auto" 
            width={1000}
            height={1000}
            />
+            {/* <Image src="/images/p6.jpeg" alt="Editorial campaign banner" 
+           className="w-full h-auto" 
+           width={1000}
+           height={1000}
+           /> */}
+{/* 
+<Image src="/images/Hero.svg" alt="Editorial campaign banner" 
+           className="w-full h-auto" 
+           width={1000}
+           height={1000}
+           /> */}
         
          </figure>
        </div>
