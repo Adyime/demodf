@@ -33,14 +33,14 @@ export function ProductShowcase() {
                   height={500}
                   
                   />
-              <div className="flex  flex-col w-full">
+              {/* <div className="flex  flex-col w-full">
               <h3 className="text-sm invert pt-2 border-b border-gray-400 text-black md:text-lg uppercase font-normal tracking-normal px-2">
                 {p.name}
                </h3>
                <h4 className="text-sm  md:text-lg   uppercase font-normal tracking-widest px-2">
                 {p.price}
                </h4>
-              </div>
+              </div> */}
                 </div>
               </figure>
             ))}
